@@ -8,7 +8,7 @@ AI automation engineer · Rio de Janeiro (UTC−3) · open to AI automation and 
 
 **Proof, not adjectives**
 
-- 26 open-source Claude Code tools, MIT, CI on every repo → [lucas-tools](https://github.com/lucas-saldanha-werneck/lucas-tools)
+- 27 open-source Claude Code tools, MIT, CI on every repo → [lucas-tools](https://github.com/lucas-saldanha-werneck/lucas-tools)
 - Merged fix in NVIDIA's SkillEvaluator → [PR #494](https://github.com/NVIDIA/SkillEvaluator/pull/494)
 - 25+ services in production on a VPS I run myself: a voice receptionist, a finance sync that replaced 4 Make.com scenarios with zero data loss, and SaaS products
 - Physicist by training: co-author of a Physical Review D paper on dark energy (2005)
@@ -20,7 +20,7 @@ Most of my repositories are private because they run real businesses — a cinem
 
 ## Open source: AI tools for Claude Code
 
-**[lucas-tools](https://github.com/lucas-saldanha-werneck/lucas-tools)** — the 26 AI tools I use every day with Claude Code: skills, hooks, mods (side panes and notes inside Claude Code) and commands, in one catalog. MIT, one repo each. To install, run this in Claude Code:
+**[lucas-tools](https://github.com/lucas-saldanha-werneck/lucas-tools)** — the 27 AI tools I use every day with Claude Code: skills, hooks, mods (side panes and notes inside Claude Code) and commands, in one catalog. MIT, one repo each. To install, run this in Claude Code:
 
 ```
 /plugin marketplace add lucas-saldanha-werneck/lucas-tools
@@ -29,7 +29,7 @@ Most of my repositories are private because they run real businesses — a cinem
 - **Claude checks its own work:** [give-up-guard](https://github.com/lucas-saldanha-werneck/give-up-guard) sends it back when it stops with "didn't check"; [side-notes](https://github.com/lucas-saldanha-werneck/side-notes) shows the one thing you may have missed; [self-improve](https://github.com/lucas-saldanha-werneck/self-improve) turns repeated corrections into fixes; [wait-loop-guard](https://github.com/lucas-saldanha-werneck/wait-loop-guard) blocks wait loops with no deadline; [polish](https://github.com/lucas-saldanha-werneck/polish) is a simplicity review; [plugin-dev-guard](https://github.com/lucas-saldanha-werneck/plugin-dev-guard) keeps edits in the source repo.
 - **Sessions that survive:** [save-clear](https://github.com/lucas-saldanha-werneck/save-clear) clears its own context and resumes from a summary; [session-keeper](https://github.com/lucas-saldanha-werneck/session-keeper), [remote-sessions](https://github.com/lucas-saldanha-werneck/remote-sessions), [session-archive](https://github.com/lucas-saldanha-werneck/session-archive), [rc-auto](https://github.com/lucas-saldanha-werneck/rc-auto).
 - **Side panes:** [assumptions-pane](https://github.com/lucas-saldanha-werneck/assumptions-pane), [idea-shelf](https://github.com/lucas-saldanha-werneck/idea-shelf), [plan-checklist](https://github.com/lucas-saldanha-werneck/plan-checklist) and [clean-view](https://github.com/lucas-saldanha-werneck/clean-view), stacked in one [side-stack](https://github.com/lucas-saldanha-werneck/side-stack).
-- **Web, secrets and the Mac:** [web-unlock](https://github.com/lucas-saldanha-werneck/web-unlock), [web-unlock-guard](https://github.com/lucas-saldanha-werneck/web-unlock-guard), [op-secrets](https://github.com/lucas-saldanha-werneck/op-secrets), [handoff-terminal](https://github.com/lucas-saldanha-werneck/handoff-terminal), [mac-remote](https://github.com/lucas-saldanha-werneck/mac-remote), [launchd-agenda](https://github.com/lucas-saldanha-werneck/launchd-agenda).
+- **Web, secrets and the Mac:** [web-unlock](https://github.com/lucas-saldanha-werneck/web-unlock), [web-unlock-guard](https://github.com/lucas-saldanha-werneck/web-unlock-guard), [chrome-focus-guard](https://github.com/lucas-saldanha-werneck/chrome-focus-guard), [op-secrets](https://github.com/lucas-saldanha-werneck/op-secrets), [handoff-terminal](https://github.com/lucas-saldanha-werneck/handoff-terminal), [mac-remote](https://github.com/lucas-saldanha-werneck/mac-remote), [launchd-agenda](https://github.com/lucas-saldanha-werneck/launchd-agenda).
 - **More:** [llm-council](https://github.com/lucas-saldanha-werneck/llm-council) asks several LLMs and lets them rank each other; [api-credit](https://github.com/lucas-saldanha-werneck/api-credit); command-line tools [stable-sync](https://github.com/lucas-saldanha-werneck/stable-sync) and [meeting-copilot](https://github.com/lucas-saldanha-werneck/meeting-copilot).
 
 

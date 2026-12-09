@@ -11,6 +11,7 @@ AI automation engineer · Rio de Janeiro (UTC−3) · open to AI automation and 
 - 27 open-source Claude Code tools, MIT, CI on every repo → [lucas-tools](https://github.com/lucas-saldanha-werneck/lucas-tools)
 - Merged fix in NVIDIA's SkillEvaluator → [PR #494](https://github.com/NVIDIA/SkillEvaluator/pull/494)
 - 25+ services in production on a VPS I run myself: a voice receptionist, a finance sync that replaced 4 Make.com scenarios with zero data loss, and SaaS products
+- One small, tested demo per job application, built on the company's public data → [demo catalog](https://github.com/lucas-saldanha-werneck?tab=repositories&q=topic%3Ajob-application-demo)
 - Physicist by training: co-author of a Physical Review D paper on dark energy (2005)
 
 Built with Claude Code. I design, review and test every change; CI runs on each repo.

@@ -24,7 +24,7 @@ Rio de Janeiro (UTC−3), remote · open to AI solutions, forward-deployed and A
 - Merged fix in NVIDIA's SkillEvaluator → [PR #494](https://github.com/NVIDIA/SkillEvaluator/pull/494)
 - 25+ services in production on a VPS I run myself
 - One small, tested demo per job application, built on the company's public data → [demo catalog](https://github.com/lucas-saldanha-werneck?tab=repositories&q=topic%3Ajob-application-demo)
-- Physicist by training: co-author of a Physical Review D paper on dark energy (2005)
+- From physics research: co-author of a Physical Review D paper on dark energy (2005)
 
 Built with Claude Code. I design, review and test every change; CI runs on each repo.
 
@@ -85,4 +85,4 @@ Most of my repositories are private because they run real businesses — a cinem
 
 ### Background
 
-Physicist by training: co-author of a Physical Review D paper on dark energy ([Phys. Rev. D 71, 043515, 2005](https://arxiv.org/abs/astro-ph/0501643)). Twenty years running production companies. Apple Certified Trainer. I have spent more of my life explaining technical systems to non-technical people than writing code — which turns out to be most of the job.
+From physics research: co-author of a Physical Review D paper on dark energy ([Phys. Rev. D 71, 043515, 2005](https://arxiv.org/abs/astro-ph/0501643)). Twenty years running production companies. Apple Certified Trainer. I have spent more of my life explaining technical systems to non-technical people than writing code — which turns out to be most of the job.

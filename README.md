@@ -4,7 +4,9 @@
 
 I build LLM agents and the integrations around them, and I run them in production. A hybrid-search RAG agent was measured on a 50-question golden set before launch (Portuguese Recall@10 0.10 → 0.78). Open-source CI eval gates fail the build on agent regressions and tool-call loops. I have built the systems of the companies I ran since 2006, so I scope with the user and ship the code myself, in TypeScript/Node and Python.
 
-Rio de Janeiro (UTC−3), remote · open to AI solutions, forward-deployed and AI engineering roles, full-time or contract
+I build AI systems that run real companies, and I open-source the tools I make along the way.
+
+Rio de Janeiro (UTC−3), remote · open to AI solutions, forward-deployed and AI engineering roles, full-time or contract, and to freelance work
 
 [LinkedIn](https://www.linkedin.com/in/lucassaldanhawerneck/) · lucas@2olhares.com · [Book a 20-min call](https://lucas.calsinc.app/pessoal/reuniao)
 
